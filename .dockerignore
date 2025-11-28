@@ -1,0 +1,10 @@
+*.db
+*.db-shm
+*.db-wal
+*.log
+.git
+.gitignore
+README.md
+.env
+*.md
+
